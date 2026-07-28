@@ -1,0 +1,131 @@
+/* ==========================
+   HERO RESPONSIVE
+========================== */
+
+
+@media(max-width:992px){
+
+
+    .hero-title{
+
+        font-size:70px;
+
+    }
+
+
+
+    .hero-subtitle{
+
+        font-size:15px;
+
+        letter-spacing:3px;
+
+    }
+
+
+
+    .hero-btn{
+
+        padding:16px 50px;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+@media(max-width:576px){
+
+
+    .hero-title{
+
+        font-size:52px;
+
+    }
+
+
+
+    .hero-subtitle{
+
+        font-size:13px;
+
+    }
+
+
+
+    .hero-btn{
+
+        padding:15px 40px;
+
+        font-size:16px;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+/* ==========================
+   SCHEDULE RESPONSIVE
+========================== */
+
+
+@media(max-width:992px){
+
+
+    .schedule-grid{
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+    .section-title h2{
+
+
+        font-size:36px;
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+   TESTIMONIAL RESPONSIVE
+========================== */
+
+
+@media(max-width:768px){
+
+
+    .testimonial-card{
+
+
+        width:280px;
+
+
+    }
+
+
+}

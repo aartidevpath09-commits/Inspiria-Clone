@@ -1,0 +1,882 @@
+/* ==========================
+   Animated Gradient
+========================== */
+
+.animated-gradient{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at 20% 20%,rgba(0,255,255,.15),transparent 30%),
+
+    radial-gradient(circle at 80% 30%,rgba(111,0,255,.15),transparent 35%),
+
+    radial-gradient(circle at 50% 90%,rgba(0,150,255,.15),transparent 40%);
+
+
+    animation:gradientMove 12s ease infinite;
+
+}
+
+
+
+@keyframes gradientMove{
+
+
+0%,100%{
+
+    transform:scale(1);
+
+}
+
+
+50%{
+
+    transform:scale(1.2);
+
+}
+
+
+}
+
+
+
+
+
+/* ==========================
+ Floating Particles
+========================== */
+
+
+.particles{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+}
+
+
+
+.particles span{
+
+
+    position:absolute;
+
+    width:6px;
+
+    height:6px;
+
+    background:#b8ffb0;
+
+    border-radius:50%;
+
+    opacity:.6;
+
+    animation:floatParticle 10s linear infinite;
+
+}
+
+
+
+.particles span:nth-child(1){
+
+    left:10%;
+
+    top:80%;
+
+    animation-duration:8s;
+
+}
+
+
+.particles span:nth-child(2){
+
+    left:25%;
+
+    top:95%;
+
+    animation-duration:12s;
+
+}
+
+
+.particles span:nth-child(3){
+
+    left:40%;
+
+    top:85%;
+
+    animation-duration:10s;
+
+}
+
+
+.particles span:nth-child(4){
+
+    left:60%;
+
+    top:90%;
+
+    animation-duration:11s;
+
+}
+
+
+.particles span:nth-child(5){
+
+    left:75%;
+
+    top:80%;
+
+    animation-duration:9s;
+
+}
+
+
+.particles span:nth-child(6){
+
+    left:90%;
+
+    top:95%;
+
+    animation-duration:13s;
+
+}
+
+
+.particles span:nth-child(7){
+
+    left:50%;
+
+    top:100%;
+
+    animation-duration:14s;
+
+}
+
+
+.particles span:nth-child(8){
+
+    left:5%;
+
+    top:90%;
+
+    animation-duration:10s;
+
+}
+
+
+
+
+
+@keyframes floatParticle{
+
+
+0%{
+
+    transform:translateY(0) scale(.5);
+
+    opacity:0;
+
+}
+
+
+20%{
+
+    opacity:1;
+
+}
+
+
+100%{
+
+    transform:translateY(-110vh) scale(1.4);
+
+    opacity:0;
+
+}
+
+
+}
+
+
+
+
+
+/* ==========================
+ Mouse Glow
+========================== */
+
+
+.mouse-glow{
+
+
+    position:absolute;
+
+
+    width:250px;
+
+
+    height:250px;
+
+
+    border-radius:50%;
+
+
+    background:
+
+    radial-gradient(circle,rgba(0,255,255,.25),transparent 70%);
+
+
+    pointer-events:none;
+
+
+    transform:translate(-50%,-50%);
+
+
+    transition:transform .05s linear;
+
+
+    z-index:1;
+
+
+}
+
+
+
+
+
+/*============================
+NEON SVG
+============================*/
+
+
+.neon-lines{
+
+
+    position:absolute;
+
+
+    inset:0;
+
+
+    width:100%;
+
+
+    height:100%;
+
+
+    opacity:.35;
+
+
+    z-index:1;
+
+
+    pointer-events:none;
+
+
+}
+
+
+
+.neon-lines path{
+
+
+    fill:none;
+
+
+    stroke:#78d9ff;
+
+
+    stroke-width:2;
+
+
+    stroke-linecap:round;
+
+
+    filter:
+
+    drop-shadow(0 0 10px #78d9ff)
+
+    drop-shadow(0 0 20px #78d9ff);
+
+
+
+    stroke-dasharray:1400;
+
+
+    stroke-dashoffset:1400;
+
+
+    animation:
+
+    drawLine 8s linear infinite;
+
+
+}
+
+
+
+.neon-lines path:nth-child(2){
+
+
+    stroke:#7effb2;
+
+
+    animation-delay:2s;
+
+
+}
+
+
+
+@keyframes drawLine{
+
+
+0%{
+
+
+    stroke-dashoffset:1400;
+
+    opacity:0;
+
+
+}
+
+
+20%{
+
+
+    opacity:1;
+
+
+}
+
+
+100%{
+
+
+    stroke-dashoffset:0;
+
+    opacity:.6;
+
+
+}
+
+
+}
+/* ==========================
+   REVEAL ANIMATION
+========================== */
+
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:1s;
+
+}
+
+
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+
+
+
+/* ==========================
+   AURORA
+========================== */
+
+
+.aurora{
+
+
+    position:absolute;
+
+
+    inset:-30%;
+
+
+    background:
+
+
+    radial-gradient(circle,#4dd0ff22 15%,transparent 35%),
+
+
+    radial-gradient(circle,#7a5cff22 20%,transparent 40%),
+
+
+    radial-gradient(circle,#8effb522 15%,transparent 35%);
+
+
+
+    animation:auroraMove 16s linear infinite;
+
+
+
+    filter:blur(90px);
+
+
+
+    opacity:.9;
+
+
+}
+
+
+
+@keyframes auroraMove{
+
+
+0%{
+
+
+    transform:translate(-10%,-10%) rotate(0deg);
+
+
+}
+
+
+50%{
+
+
+    transform:translate(8%,6%) rotate(180deg);
+
+
+}
+
+
+100%{
+
+
+    transform:translate(-10%,-10%) rotate(360deg);
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+   FLOATING ORBS
+========================== */
+
+
+.orb{
+
+
+    position:absolute;
+
+
+    border-radius:50%;
+
+
+    filter:blur(50px);
+
+
+    animation:floatOrb 14s ease-in-out infinite;
+
+
+}
+
+
+
+.orb1{
+
+
+    width:220px;
+
+
+    height:220px;
+
+
+    background:#4dd0ff33;
+
+
+    left:10%;
+
+
+    top:15%;
+
+
+}
+
+
+
+.orb2{
+
+
+    width:280px;
+
+
+    height:280px;
+
+
+    background:#7a5cff33;
+
+
+    right:15%;
+
+
+    top:20%;
+
+
+    animation-delay:3s;
+
+
+}
+
+
+
+.orb3{
+
+
+    width:250px;
+
+
+    height:250px;
+
+
+    background:#8effb533;
+
+
+    left:45%;
+
+
+    bottom:8%;
+
+
+    animation-delay:6s;
+
+
+}
+
+
+
+@keyframes floatOrb{
+
+
+0%,100%{
+
+
+    transform:translateY(0);
+
+
+}
+
+
+50%{
+
+
+    transform:translateY(-40px);
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+   STAR BACKGROUND
+========================== */
+
+
+.stars{
+
+
+    position:absolute;
+
+
+    inset:0;
+
+
+
+    background-image:
+
+
+    radial-gradient(white 1px,transparent 1px);
+
+
+
+    background-size:60px 60px;
+
+
+
+    opacity:.18;
+
+
+
+    animation:starsMove 30s linear infinite;
+
+
+}
+
+
+
+@keyframes starsMove{
+
+
+from{
+
+
+    background-position:0 0;
+
+
+}
+
+
+
+to{
+
+
+    background-position:0 600px;
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+   HERO TEXT ANIMATION
+========================== */
+
+
+.hero-title{
+
+
+    animation:titlePop 1.4s ease;
+
+
+}
+
+
+
+.hero-subtitle{
+
+
+    animation:fadeTop 1.2s ease;
+
+
+}
+
+
+
+.hero-btn{
+
+
+    animation:fadeBottom 1.8s ease;
+
+
+}
+
+
+
+
+
+@keyframes titlePop{
+
+
+0%{
+
+
+    opacity:0;
+
+
+    transform:scale(.8);
+
+
+}
+
+
+
+100%{
+
+
+    opacity:1;
+
+
+    transform:scale(1);
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+@keyframes fadeTop{
+
+
+from{
+
+
+    opacity:0;
+
+
+    transform:translateY(-30px);
+
+
+}
+
+
+
+to{
+
+
+    opacity:1;
+
+
+    transform:translateY(0);
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+@keyframes fadeBottom{
+
+
+from{
+
+
+    opacity:0;
+
+
+    transform:translateY(40px);
+
+
+}
+
+
+
+to{
+
+
+    opacity:1;
+
+
+    transform:translateY(0);
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+   BUTTON SHINE EFFECT
+========================== */
+
+
+.hero-btn{
+
+
+    position:relative;
+
+
+    overflow:hidden;
+
+
+}
+
+
+
+.hero-btn::after{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    left:-120%;
+
+
+    top:0;
+
+
+
+    width:60%;
+
+
+    height:100%;
+
+
+
+    background:rgba(255,255,255,.35);
+
+
+
+    transform:skewX(-30deg);
+
+
+
+    transition:.8s;
+
+
+}
+
+
+
+.hero-btn:hover::after{
+
+
+    left:150%;
+
+
+}
